@@ -25,7 +25,7 @@ Currently moving from ML fundamentals into hands-on ML engineering and real-worl
 
 I like understanding **how things work under the hood** — from APIs and distributed systems to smart-contract execution and ML models.
 
-I am particularly interested in **system design, protocol correctness, developer tooling, and building reliable software that can actually be used in the real world.**
+I am particularly interested in **system design, protocol correctness, developer tooling, and building reliable software that can actually be used in the real world.** <3
 
 ### Let us build something interesting:
 
