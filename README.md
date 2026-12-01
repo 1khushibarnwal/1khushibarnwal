@@ -15,7 +15,7 @@ Solidity · Ethereum Virtual Machine (EVM) · Foundry · Smart Contracts · DeFi
 
 **⚙️ Backend & Full-Stack** :
 
-Node.js · Express · Next.js · REST APIs · MongoDB · MySQL · Authentication · AI-powered applications
+Node.js · Express · React.js · Next.js · REST APIs · MongoDB · MySQL · Authentication · AI-powered applications
 
 **🧠 Machine Learning** :
 
