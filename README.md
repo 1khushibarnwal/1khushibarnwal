@@ -33,7 +33,7 @@ I am always open to **open-source contributions, interesting project ideas, tech
 
 📫 Email me here: **1khushibarnwal.dev@gmail.com**
 
-> *Let us connect for something crazyy.* \
+> *Let us connect for something crazy.* \
 > *Find me: @1khushibarnwal* 
 
 ## 🌐 Let's connect here:
