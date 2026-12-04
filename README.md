@@ -13,7 +13,7 @@ I started with full-stack development and gradually moved deeper into **backend 
 
 Solidity · Ethereum Virtual Machine (EVM) · Foundry · Smart Contracts · DeFi · Protocol Design · Web2 ↔ Web3 Integrations
 
-**⚙️ Backend & Full-Stack** :
+**⚙️ Backend and Full-Stack** :
 
 Node.js · Express.js · React.js · Next.js · REST APIs · MongoDB · MySQL · Authentication · AI-powered applications
 
