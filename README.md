@@ -1,5 +1,5 @@
 <h1 align="center">Hey there, Khushi Barnwal this side!</h1> 
-<h3 align="center">A Full-Stack developer from India, passionate about Blockchains and an aspiring ML Engineer.</h3>
+<h3 align="center">A Full-Stack developer from India, passionate about Blockchains and an aspiring Machine Learning Engineer.</h3>
 
 # 💫 About Me:
 
