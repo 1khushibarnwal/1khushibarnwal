@@ -3,7 +3,7 @@
 
 # 💫 About Me:
 
-I am a developer from **West Bengal, India** who enjoys building things at the intersection of **Web3, backend engineering, and Machine Learning**.
+I am a developer from **WB, India** who enjoys building things at the intersection of **Web3, backend engineering, and Machine Learning**.
 
 I started with full-stack development and gradually moved deeper into **backend systems, Solidity, EVM smart contracts, and protocol development**. These days, I am also exploring **Machine Learning**, actively strengthening my DSA and problem-solving skills, and learning how to take Machine Learning beyond theory and into practical, production-oriented systems.
 
